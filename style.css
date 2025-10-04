@@ -1,0 +1,59 @@
+body {
+    font-family: 'Chewy', sans-serif;
+    color: white;
+}
+
+.main-container {
+    margin: 40px auto ;
+    display: flex;
+    background-color: #000000;
+    width: 450px;
+    height: 700px;
+    border-radius: 15px;
+    padding: 30px;
+    flex-direction: column;
+    box-shadow: 5px 5px 3px gray;
+
+}
+
+.button-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+
+.main-panel {
+    padding-right: 20px;
+    font-size: 60px;
+    text-align: end;
+
+}
+
+.secondary-panel {
+    padding-right: 40px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-size: 25px;
+    text-align: end;
+
+}
+.buttons {
+    margin: 0;
+    padding: 0;
+    background-color: darkslategrey;
+    width: 80px;
+    height: 80px;
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+
+}
+
+.color {
+    background-color: lightblue;
+}
