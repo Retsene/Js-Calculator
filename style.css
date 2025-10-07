@@ -6,7 +6,7 @@ body {
 .main-container {
     margin: 40px auto ;
     display: flex;
-    background-color: #000000;
+    background-color: black;
     width: 450px;
     height: 700px;
     border-radius: 15px;
