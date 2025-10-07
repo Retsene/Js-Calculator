@@ -60,6 +60,7 @@ numButtons.forEach((numBtn) => {
 });
 
 // Operators button
+
 const opButtons = document.querySelectorAll('.op');
 
 opButtons.forEach((opBtn) => {
